@@ -1,0 +1,4 @@
+google-adk==1.16.0
+requests
+google-generativeai
+google-cloud-aiplatform
